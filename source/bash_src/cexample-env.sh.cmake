@@ -39,6 +39,6 @@ export LD_LIBRARY_PATH=$CEXAMPLE_INSTALL/lib:${LD_LIBRARY_PATH//${OLD_LDLIBPATH}
 export CMAKE_PREFIX_PATH=$CEXAMPLE_INSTALL:${CMAKE_PREFIX_PATH//${OLD_CMAKE_PREF}/}
 export PYTHONPATH=${CEXAMPLESYSPY}:${PYTHONPATH//${OLD_CEXAMPLESYSPY}}
 
-echo -e "Gatherize install directory set to ${CEXAMPLE_INSTALL}"
+echo -e "cproj install directory set to ${CEXAMPLE_INSTALL}"
 
 return 0
